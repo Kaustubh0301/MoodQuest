@@ -12,7 +12,7 @@ import {
 } from 'react-native';
 import { Send, Bot, Heart, Lightbulb } from 'lucide-react-native';
 
-const API_KEY = "AIzaSyCdFmhV6ypDZIVoesgiG9WpegqzLRZx1nA"; // Move to .env in production
+const API_KEY = process.env.EXPO_PUBLIC_GOOGLE_API_KEY; // Move to .env in production
 
 // --- Message Type ---
 interface Message {
